@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "numpy": "^0.0.1",
+    "pandas": "^0.0.3",
+    "scipy": "^0.1.4",
+    "statsmodels": "^0.0.1-security"
+  }
+}
